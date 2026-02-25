@@ -1,9 +1,7 @@
 # main.py
 
 import argparse
-import SVR
-import SVC
-import SVDD
+from core import SVR, SVC, SVDD
 
 
 def main():
